@@ -1,0 +1,8 @@
+# Personal Claude Code settings
+.claude/
+
+# OS and editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
